@@ -43,8 +43,7 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 ---
 
 ### III. IA in medicina, applicazioni e responsabilità
-
-* Metodo scientifico obsoleto?:*
+* Su metodo scientifico ed IA:*
 - Anderson, Chris *The data seluge makes the scientific method obsolete?*
   [wired 2007](https://www.wired.com/2008/06/pb-theory/)
 
