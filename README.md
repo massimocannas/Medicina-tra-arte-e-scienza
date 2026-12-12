@@ -44,6 +44,10 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 
 ### III. IA in medicina, applicazioni e responsabilità
 
+* Metodo scientifico obsoleto?:*
+- Anderson, Chris *The data seluge makes the scientific method obsolete?*
+  [wired 2007](https://www.wired.com/2008/06/pb-theory/)
+
 *Sull'uso dell'IA nei clinical trials:*
 - Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
 [digital medicine 2025](https://www.nature.com/articles/s41746-025-02048-5)
