@@ -51,7 +51,7 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 *Sull'inadeguatezza dell'espressione "intelligenza artificiale" e il conseguente rischio etico:*
 
 - Ivo De Gennaro, *Nullo animi labore. Una nota sull’uso responsabile dell’intelligenza artificiale.*  
-  [eudia 2026](https://www.eudia.org/saggio-nullo-animi-labore-una-nota-sulluso-responsabile-dellintelligenza-artificiale/)  
+[eudia 2026](https://www.eudia.org/saggio-nullo-animi-labore-una-nota-sulluso-responsabile-dellintelligenza-artificiale/)  
 
 *IA e clinical trials:*
 - Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
