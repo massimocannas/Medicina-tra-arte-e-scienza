@@ -53,7 +53,7 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 - Ivo De Gennaro, *Nullo animi labore. Una nota sull’uso responsabile dell’intelligenza artificiale.*  
    [eudia 2026](https://www.eudia.org/saggio-nullo-animi-labore-una-nota-sulluso-responsabile-dellintelligenza-artificiale/)  
 
-* IA e clinical trials:*
+*IA e clinical trials:*
 - Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
 [digital medicine 2025](https://www.nature.com/articles/s41746-025-02048-5)
 
