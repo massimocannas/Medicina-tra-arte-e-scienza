@@ -57,7 +57,7 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 - Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
 [digital medicine 2025](https://www.nature.com/articles/s41746-025-02048-5)
 
-* IA ed apprendimento in medicina:*
+*IA ed apprendimento in medicina:*
 - Ke, Y. et al. *AI-induced never-skilling in medical education*
 [nature medicine 2026](https://www.nature.com/articles/s41591-026-04438-y)
 
