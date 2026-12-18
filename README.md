@@ -47,13 +47,19 @@ Una selezione di testi di approfondimento sui tre temi toccati nel seminario:
 - Anderson, Chris *The data seluge makes the scientific method obsolete?*
   [wired 2007](https://www.wired.com/2008/06/pb-theory/)
 
-*Sull'uso dell'IA nei clinical trials:*
-- Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
-[digital medicine 2025](https://www.nature.com/articles/s41746-025-02048-5)
 
 *Sull'inadeguatezza dell'espressione "intelligenza artificiale" e il conseguente rischio etico:*
 
 - Ivo De Gennaro, *Nullo animi labore. Una nota sull’uso responsabile dell’intelligenza artificiale.*  
-   [eudia 2026](https://www.eudia.org/saggio-nullo-animi-labore-una-nota-sulluso-responsabile-dellintelligenza-artificiale/)
+   [eudia 2026](https://www.eudia.org/saggio-nullo-animi-labore-una-nota-sulluso-responsabile-dellintelligenza-artificiale/)  
+
+* IA e clinical trials:*
+- Badani, A., de Moraes, F.Y., Vollmuth, P. et al. *AI and innovation in clinical trials*
+[digital medicine 2025](https://www.nature.com/articles/s41746-025-02048-5)
+
+* IA ed apprendimento in medicina:*
+- Ke, Y. et al. *
+[nature medicine 2026](https://www.nature.com/articles/s41591-026-04438-y)
+
   
-Alcuni dei testi sono disponibili nella cartella del Team omonimo. Codice team: czgz3t7 (studenti Univ. di Cagliari)
+Per informazioni: massimo.cannas@unica.it
